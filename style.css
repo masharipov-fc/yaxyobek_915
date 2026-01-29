@@ -1,0 +1,129 @@
+* {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+
+Try hack me, [16.08.2025 10:11]
+font-family: sans-serif;
+        }
+        
+        
+ 
+        header {
+        background-color: white;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        }
+        
+        .navbar {
+        display: flex;
+        width: 90%;
+        border-radius: 15px;
+        justify-content: space-between;
+        align-items: center;
+        }
+        
+        .logo {
+        font-size: 24px;
+        font-weight: bold;
+        }
+        
+        nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        }
+        
+        nav a {
+        text-decoration: none;
+        color: #333;
+        }
+        
+        .contact-info {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        }
+        
+        .add-btn {
+        padding: 8px 16px;
+        background-color: #f3f3f3;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+        }
+        
+        .hero {
+        background-image: url(orinboy.jpg);
+        background-size: cover;
+        background-position: center;
+        height: 90vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        }
+        
+        .overlay {
+        background-color: rgba(255, 255, 255, 0.85);
+        padding: 40px;
+        text-align: center;
+        max-width: 700px;
+        border-radius: 10px;
+        }
+        
+        .guide-btn {
+        background: transparent;
+        border: 1px solid #333;
+        padding: 5px 15px;
+        margin-bottom: 15px;
+        font-size: 12px;
+        border-radius: 15px;
+        cursor: pointer;
+        }
+        
+        h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+        }
+        
+        p {
+        margin-bottom: 25px;
+        font-size: 16px;
+        }
+        
+        .search-box {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 25px;
+        }
+        
+        .search-box input {
+        padding: 10px;
+        width: 60%;
+        border: 1px solid #ccc;
+        border-radius: 25px 0 0 25px;
+        outline: none;
+        }
+        
+        .search-btn {
+        padding: 10px 15px;
+        border: none;
+        background-color: #ffc107;
+        border-radius: 0 25px 25px 0;
+        cursor: pointer;
+        }
+        
+        .options {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        }
+        
+        .option {
+        background-color: #f0f0f0;
+        padding: 10px 15px;
+        border-radius: 20px;
+        cursor: pointer;
+        }

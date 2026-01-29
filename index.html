@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analytics haqida - Ma'lumotlar Tahlili Sayti</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #007bff;
+        }
+        main {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        h1, h2, h3 {
+            color: #007bff;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        table th {
+            background-color: #007bff;
+            color: white;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .accordion {
+            background-color: #eee;
+            color: #444;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+            transition: 0.4s;
+            margin-bottom: 5px;
+        }
+        .active, .accordion:hover {
+            background-color: #ccc;
+        }
+        .panel {
+            padding: 0 18px;
+            display: none;
+            background-color: white;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Data Analytics haqida To'liq Ma'lumotlar Sayti</h1>
+    <p>Ma'lumotlar tahlili dunyosiga kirib, eng yangi va batafsil ma'lumotlarni o'rganing!</p>
+</header>
+
+<nav>
+    <a href="#bosh-sahifa">Bosh sahifa</a>
+    <a href="#nima-bu">Nima bu Data Analytics?</a>
+    <a href="#turlari">Turlari</a>
+    <a href="#vositalar">Vositalar</a>
+    <a href="#foydalari">Foydalari</a>
+    <a href="#kasblar">Kasblar</a>
+    <a href="#misollar">Misollar</a>
+    <a href="#kelajak">Kelajak</a>
+</nav>
+
+<main>
+    <section id="bosh-sahifa">
+        <h2>Bosh sahifa</h2>
+        <p>Xush kelibsiz! Ushbu sayt Data Analytics (Ma'lumotlar Tahlili) mavzusiga bag'ishlangan. Bu yerda siz ma'lumotlar tahlilining asoslari, turlari, vositalari, foydalari va ko'proq ma'lumotlarni topasiz. Sayt juda ko'p ma'lumot bilan boyitilgan bo'lib, har bir bo'lim batafsil tushuntirilgan.</p>
+        <p>Data Analytics - bu ma'lumotlarni yig'ish, qayta ishlash va tahlil qilish orqali biznes va ilmiy qarorlar qabul qilish jarayoni. Bugungi kunda bu soha juda rivojlangan va talab yuqori.</p>
+    </section>
+
+    <section id="nima-bu">
+        <h2>Nima bu Data Analytics?</h2>
+        <p>Data Analytics - ma'lumotlarning katta hajmini tahlil qilish va undan foydali xulosalar chiqarish jarayoni. Bu jarayon statistika, matematika va kompyuter fanlariga asoslanadi.</p>
+        <h3>Asosiy Bosqichlari:</h3>
+        <ul>
+            <li><strong>Ma'lumot Yig'ish:</strong> Turli manbalardan ma'lumot to'plash (sensorlar, bazalar, veb-saytlar).</li>
+            <li><strong>Ma'lumot Tozalash:</strong> Noto'g'ri yoki ortiqcha ma'lumotlarni olib tashlash.</li>
+            <li><strong>Tahlil:</strong> Statistik usullar va algoritmlardan foydalanish.</li>
+            <li><strong>Vizualizatsiya:</strong> Grafiklar va diagrammalar orqali natijalarni ko'rsatish.</li>
+            <li><strong>Qaror Qabul Qilish:</strong> Tahlil natijalariga asoslanib strategiyalar ishlab chiqish.</li>
+        </ul>
+        <p>Bu soha 1960-yillardan boshlangan, ammo Big Data va AI rivoji bilan 2000-yillarda portlash qilgan. Hozirda dunyoda 10 milliondan ortiq mutaxassis ishlaydi.</p>
+    </section>
+
+    <section id="turlari">
+        <h2>Data Analytics Turlari</h2>
+        <p>Data Analytics bir necha turga bo'linadi. Quyida batafsil tavsif:</p>
+        <table>
+            <tr>
+                <th>Turi</th>
+                <th>Tavsif</th>
+                <th>Misol</th>
+            </tr>
+            <tr>
+                <td>Deskriptiv (Tavsifiy)</td>
+                <td>O'tgan voqealarni tavsif qilish. Nima sodir bo'lganini ko'rsatadi.</td>
+                <td>Sotuv hisobotlari.</td>
+            </tr>
+            <tr>
+                <td>Diagnostik (Tashxisiy)</td>
+                <td>Nima uchun sodir bo'lganini tushuntirish.</td>
+                <td>Sotuv pasayish sabablarini topish.</td>
+            </tr>
+            <tr>
+                <td>Predictiv (Bashoratli)</td>
+                <td>Kelajakni bashorat qilish, masalan, mashinaviy o'rganish orqali.</td>
+                <td>Ob-havo prognozi.</td>
+            </tr>
+            <tr>
+                <td>Preskriptiv (Retseptiv)</td>
+                <td>Qanday harakat qilish kerakligini tavsiya qilish.</td>
+                <td>Avtomatlashtirilgan marketing strategiyalari.</td>
+            </tr>
+        </table>
+        <p>Har bir tur o'ziga xos algoritmlardan foydalanadi va biznesda muhim rol o'ynaydi.</p>
+    </section>
+
+    <section id="vositalar">
+        <h2>Data Analytics Vositalari</h2>
+        <p>Quyida eng mashhur vositalar ro'yxati. Har biri haqida batafsil ma'lumot.</p>
+        <button class="accordion">Python (Pandas, NumPy)</button>
+        <div class="panel">
+            <p>Python - eng mashhur til. Pandas kutubxonasi ma'lumotlarni manipulyatsiya qilish uchun, NumPy esa matematik hisoblar uchun. Misol kod:</p>
+            <pre><code>import pandas as pd
+df = pd.read_csv('data.csv')
+print(df.describe())</code></pre>
+            <p>Python bepul va keng qo'llaniladi. 80% mutaxassislar undan foydalanadi.</p>
+        </div>
+
+        <button class="accordion">R Til</button>
+        <div class="panel">
+            <p>R - statistik tahlil uchun maxsus yaratilgan. ggplot2 kutubxonasi vizualizatsiya uchun ajoyib. Misol: boxplot diagrammasi.</p>
+            <p>R akademik doiralarda mashhur, ammo biznesda Python'ga yutqazmoqda.</p>
+        </div>
+
+        <button class="accordion">SQL</button>
+        <div class="panel">
+            <p>SQL - ma'lumotlar bazalaridan so'rov yuborish uchun. Misol: SELECT * FROM users WHERE age > 30;</p>
+            <p>Hamma mutaxassislar SQL bilishi kerak. PostgreSQL, MySQL kabi DBMS bilan ishlaydi.</p>
+        </div>
+
+        <button class="accordion">Tableau</button>
+        <div class="panel">
+            <p>Tableau - vizualizatsiya vositasi. Drag-and-drop interfeys. Narxi: $70/oy.</p>
+            <p>Fortune 500 kompaniyalarining 80% ishlatadi.</p>
+        </div>
+
+        <button class="accordion">Power BI</button>
+        <div class="panel">
+            <p>Microsoft Power BI - integratsiyasi yaxshi. Bepul versiyasi bor.</p>
+            <p>Real-time dashboardlar yaratish uchun ideal.</p>
+        </div>
+
+        <p>Qo'shimcha vositalar: Excel (asosiy), SAS, SPSS, Hadoop (Big Data uchun), Spark.</p>
+    </section>
+
+    <section id="foydalari">
+        <h2>Data Analytics Foydalari</h2>
+        <p>Data Analytics biznes va jamiyatga quyidagi foydalarni beradi:</p>
+        <ul>
+            <li><strong>Tezroq Qarorlar:</strong> Ma'lumotlar asosida 30% tezroq qaror qabul qilish.</li>
+            <li><strong>Xarajatni Kamaytirish:</strong> Operatsiyalarni optimallashtirish orqali 20-25% tejash.</li>
+            <li><strong>Mijozlar Bilan Yaxshi Aloqa:</strong> Shaxsiy takliflar orqali sotuvni 15% oshirish.</li>
+            <li><strong>Risklarni Bashorat Qilish:</strong> Firibgarlikni 40% kamaytirish.</li>
+            <li><strong>Innovatsiyalar:</strong> Yangi mahsulotlar ishlab chiqishda yordam berish.</li>
+        </ul>
+        <p>Dunyoda data-driven kompaniyalar 5-6% ko'proq daromad oladi (McKinsey ma'lumotlari).</p>
+    </section>
+
+    <section id="kasblar">
+        <h2>Data Analytics Kasblari</h2>
+        <p>Bu sohada ishlaydigan kasblar va ularning o'rtacha maoshi (AQSh dollari, yillik):</p>
+        <table>
+            <tr>
+                <th>Kasb</th>
+                <th>Tavsif</th>
+                <th>O'rtacha Maosh</th>
+            </tr>
+            <tr>
+                <td>Data Analyst</td>
+                <td>Ma'lumotlarni tahlil qilish va hisobotlar tayyorlash.</td>
+                <td>$65,000</td>
+            </tr>
+            <tr>
+                <td>Data Scientist</td>
+                <td>Mashinaviy o'rganish modellari yaratish.</td>
+                <td>$120,000</td>
+            </tr>
+            <tr>
+                <td>Business Intelligence Analyst</td>
+                <td>Biznes metrikalarini kuzatish.</td>
+                <td>$85,000</td>
+            </tr>
+            <tr>
+                <td>Data Engineer</td>
+                <td>Ma'lumotlar infratuzilmasini qurish.</td>
+                <td>$110,000</td>
+            </tr>
+        </table>
+        <p>O'zbekistonda bu kasblar uchun talab ortib bormoqda. Coursera, Udemy orqali o'rganish mumkin.</p>
+    </section>
+
+    <section id="misollar">
+        <h2>Real Hayot Misollari</h2>
+        <p>Quyida mashhur kompaniyalar misollari:</p>
+        <ul>
+            <li><strong>Netflix:</strong> Foydalanuvchi xatti-harakatlarini tahlil qilib, tavsiyalar beradi. Natija: 75% ko'rishlar tavsiyalar orqali.</li>
+            <li><strong>Amazon:</strong> Sotuvlarni bashorat qilish orqali omborni optimallashtiradi. Xarajatlar 25% kamaygan.</li>
+            <li><strong>Uber:</strong> Trafikni tahlil qilib, narxlarni dinamik o'zgartiradi (surge pricing).</li>
+            <li><strong>Google:</strong> Qidiruv algoritmlari data analytics asosida ishlaydi.</li>
+            <li><strong>Tibbiyot:</strong> COVID-19 pandemiyasida ma'lumotlarni tahlil qilib, vaktsinalarni taqsimlash.</li>
+        </ul>
+        <p>O'zbekistonda: Uzum Market sotuvlarni tahlil qiladi, banklar kredit risklarini baholaydi.</p>
+    </section>
+
+    <section id="kelajak">
+        <h2>Data Analyticsning Kelajagi</h2>
+        <p>2025-2030 yillarda quyidagi trendlar kutilmoqda:</p>
+        <ul>
+            <li><strong>AI va ML Integratsiyasi:</strong> Avtomatlashtirilgan tahlillar 50% ko'payadi.</li>
+            <li><strong>Big Data:</strong> 175 zettabayt ma'lumot (2025 yilga qadar).</li>
+            <li><strong>Etika va Maxfiylik:</strong> GDPR kabi qonunlar kuchayadi.</li>
+            <li><strong>Real-time Analytics:</strong> IoT qurilmalari orqali.</li>
+            <li><strong>Edge Computing:</strong> Ma'lumotlarni joyida tahlil qilish.</li>
+        </ul>
+        <p>Dunyoda 2025 yilga qadar 11 million yangi ish o'rni ochiladi (Gartner).</p>
+        <p>Agar siz bu sohani o'rganmoqchi bo'lsangiz, Python bilan boshlang va Kaggle'da amaliyot oling!</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Data Analytics Sayti. Barcha huquqlar himoyalangan. Ma'lumotlar ochiq manbalardan olingan.</p>
+</footer>
+
+<script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+
+    for (i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var panel = this.nextElementSibling;
+            if (panel.style.display === "block") {
+                panel.style.display = "none";
+            } else {
+                panel.style.display = "block";
+            }
+        });
+    }
+</script>
+
+</body>
+</html>

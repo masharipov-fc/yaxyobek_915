@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Professional IT kompaniyasi - veb-saytlar, mobil ilovalar, AI yechimlar." />
+    <title>TechMaster | Professional IT Solutions</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="itpark.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h2>Tech<span>Master</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#about">Biz haqimizda</a></li>
+                <li><a href="#services">Xizmatlar</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text" data-aos="fade-up">
+                <h1>Zamonaviy IT Yechimlar</h1>
+                <p>Biznesingizni raqamli dunyoda kuchaytiring. Professional veb-saytlar, mobil ilovalar va AI yechimlar.</p>
+                <a href="#contact" class="btn-primary">Boshlash</a>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=815&q=80" alt="IT Solutions">
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 data-aos="fade-up">Biz haqimizda</h2>
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-code"></i>
+                    <h3>Professional Kod</h3>
+                    <p>Toza, samarali va xavfsiz kod yozamiz.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Tez Ishga Tushirish</h3>
+                    <p>Loyihalarni belgilangan muddatda yetkazamiz.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Qo'llab-quvvatlash</h3>
+                    <p>Har doim yordam berishga tayyormiz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 data-aos="fade-up">Xizmatlarimiz</h2>
+            <div class="services-grid">
+                <div class="service-item" data-aos="zoom-in">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Veb Saytlar</h3>
+                    <p>React, Vue, Laravel, WordPress</p>
+                </div>
+                <div class="service-item" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobil Ilovalar</h3>
+                    <p>Flutter, React Native, Swift</p>
+                </div>
+                <div class="service-item" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-brain"></i>
+                    <h3>Sun'iy Intellekt</h3>
+                    <p>ML modellari, Chatbotlar, Analitika</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 data-aos="fade-up">Portfolio</h2>
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="web">Veb</button>
+                <button class="filter-btn" data-filter="mobile">Mobil</button>
+                <button class="filter-btn" data-filter="ai">AI</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item web" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Web Project">
+                    <div class="overlay">
+                        <h3>E-commerce Platform</h3>
+                        <p>React + Node.js</p>
+                    </div>
+                </div>
+                <div class="portfolio-item mobile" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Mobile App">
+                    <div class="overlay">
+                        <h3>Fitness App</h3>
+                        <p>Flutter</p>
+                    </div>
+                </div>
+                <div class="portfolio-item ai" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="AI Project">
+                    <div class="overlay">
+                        <h3>AI Chatbot</h3>
+                        <p>Python + GPT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 data-aos="fade-up">Bog'lanish</h2>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Xorazm, O'zbekiston</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+998 99 960 28 81</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>fcyaxyobek@gmail.com</p>
+                    </div>
+                </div>
+                <form class="contact-form" data-aos="fade-left" action="https://formspree.io/f/your-email" method="POST">
+                    <input type="text" name="Yaxyobek" placeholder="Ismingiz" required />
+                    <input type="email" name="email" placeholder="Email" required />
+                    <textarea name="message" placeholder="Xabar..." required></textarea>
+                    <button type="submit" class="btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 TechMaster. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="itpark.js"></script>
+</body>
+</html>
