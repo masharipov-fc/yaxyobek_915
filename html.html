@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Mini Web OS</title>
+
+<style>
+/* ====== GLOBAL ====== */
+*{box-sizing:border-box;font-family:monospace}
+body{
+  margin:0;
+  height:100vh;
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  overflow:hidden;
+}
+
+/* ====== DESKTOP ====== */
+#desktop{
+  height:calc(100vh - 40px);
+  padding:15px;
+  display:flex;
+  gap:20px;
+  color:white;
+}
+
+.icon{
+  cursor:pointer;
+  text-align:center;
+  width:80px;
+}
+
+/* ====== WINDOW ====== */
+.window{
+  position:absolute;
+  width:360px;
+  height:260px;
+  background:#f4f4f4;
+  border-radius:6px;
+  box-shadow:0 20px 40px rgba(0,0,0,.4);
+  overflow:hidden;
+}
+
+.title{
+  background:#222;
+  color:white;
+  padding:6px;
+  cursor:move;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.title button{
+  background:red;
+  border:none;
+  color:white;
+  cursor:pointer;
+}
+
+.content{
+  padding:8px;
+  height:calc(100% - 32px);
+}
+
+/* ====== TASKBAR ====== */
+#taskbar{
+  height:40px;
+  background:#111;
+  color:white;
+  display:flex;
+  align-items:center;
+  padding:0 10px;
+  gap:10px;
+}
+
+.task-btn{
+  background:#333;
+  padding:4px 8px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div id="desktop">
+  <div class="icon" data-app="notes">📝<br>Notes</div>
+  <div class="icon" data-app="terminal">💻<br>Terminal</div>
+</div>
+
+<div id="taskbar"></div>
+
+<script>
+/* ====== OS KERNEL ====== */
+const OS = {
+  z:1,
+  windows:{},
+  fs: JSON.parse(localStorage.getItem("FS")) || {
+    "notes.txt":"Salom, Web OS!"
+  }
+};
+
+function saveFS(){
+  localStorage.setItem("FS", JSON.stringify(OS.fs));
+}
+
+/* ====== ICON CLICK ====== */
+document.querySelectorAll(".icon").forEach(i=>{
+  i.onclick=()=>openApp(i.dataset.app)
+});
+
+/* ====== OPEN APP ====== */
+function openApp(app){
+  const id = "w"+Date.now();
+
+  const win = document.createElement("div");
+  win.className="window";
+  win.style.left="100px";
+  win.style.top="80px";
+  win.style.zIndex=++OS.z;
+  win.dataset.id=id;
+
+  const title=document.createElement("div");
+  title.className="title";
+  title.innerHTML=`<span>${app}</span><button>x</button>`;
+
+  const content=document.createElement("div");
+  content.className="content";
+
+  if(app==="notes") content.appendChild(notesApp());
+  if(app==="terminal") content.appendChild(terminalApp());
+
+  win.append(title,content);
+  document.body.appendChild(win);
+
+  OS.windows[id]=win;
+  addTaskbar(id,app);
+
+  title.querySelector("button").onclick=()=>{
+    win.remove();
+    delete OS.windows[id];
+    document.querySelector(`[data-task="${id}"]`).remove();
+  }
+
+  drag(win,title);
+}
+
+/* ====== DRAG ====== */
+function drag(win,bar){
+  let x,y;
+  bar.onmousedown=e=>{
+    win.style.zIndex=++OS.z;
+    x=e.clientX-win.offsetLeft;
+    y=e.clientY-win.offsetTop;
+    document.onmousemove=e=>{
+      win.style.left=e.clientX-x+"px";
+      win.style.top=e.clientY-y+"px";
+    }
+    document.onmouseup=()=>document.onmousemove=null;
+  }
+}
+
+/* ====== TASKBAR ====== */
+function addTaskbar(id,app){
+  const btn=document.createElement("div");
+  btn.className="task-btn";
+  btn.textContent=app;
+  btn.dataset.task=id;
+  btn.onclick=()=>OS.windows[id].style.zIndex=++OS.z;
+  taskbar.appendChild(btn);
+}
+
+/* ====== NOTES APP ====== */
+function notesApp(){
+  const t=document.createElement("textarea");
+  t.style.width="100%";
+  t.style.height="100%";
+  t.value=OS.fs["notes.txt"]||"";
+  t.oninput=()=>{
+    OS.fs["notes.txt"]=t.value;
+    saveFS();
+  }
+  return t;
+}
+
+/* ====== TERMINAL APP ====== */
+function terminalApp(){
+  const box=document.createElement("div");
+  box.style.height="100%";
+  box.style.background="black";
+  box.style.color="lime";
+  box.style.padding="5px";
+  box.tabIndex=0;
+  box.textContent="> ";
+
+  box.addEventListener("keydown",e=>{
+    if(e.key==="Enter"){
+      const cmd=box.textContent.split("> ").pop().trim();
+      box.textContent+="\n"+runCmd(cmd)+"\n> ";
+      box.scrollTop=box.scrollHeight;
+    }
+  });
+  return box;
+}
+
+function runCmd(cmd){
+  if(cmd==="ls") return Object.keys(OS.fs).join(" ");
+  if(cmd.startsWith("cat")){
+    const f=cmd.split(" ")[1];
+    return OS.fs[f]||"file yo‘q";
+  }
+  if(cmd==="clear") return "";
+  return "buyruq topilmadi";
+}
+</script>
+</body>
+</html>
