@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+overflow-x:hidden;
+}
+
+/* navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 10%;
+position:fixed;
+width:100%;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+}
+
+nav h2{
+letter-spacing:2px;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+
+/* hero */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+}
+
+.hero h1{
+font-size:70px;
+font-weight:700;
+}
+
+.hero p{
+margin-top:10px;
+color:#aaa;
+}
+
+.hero button{
+margin-top:25px;
+padding:12px 30px;
+border:none;
+background:white;
+color:black;
+cursor:pointer;
+font-weight:500;
+}
+
+/* portfolio grid */
+
+.section{
+padding:120px 10%;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.project{
+position:relative;
+overflow:hidden;
+cursor:pointer;
+}
+
+.project img{
+width:100%;
+display:block;
+transition:0.6s;
+}
+
+.project:hover img{
+transform:scale(1.1);
+}
+
+.project-title{
+position:absolute;
+bottom:20px;
+left:20px;
+font-size:20px;
+}
+
+/* about */
+
+.about{
+max-width:700px;
+margin:auto;
+text-align:center;
+line-height:1.7;
+color:#aaa;
+}
+
+/* footer */
+
+footer{
+text-align:center;
+padding:40px;
+color:#777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h2>Portfolio</h2>
+
+<div>
+<a href="#">Home</a>
+<a href="#work">Work</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>Masharipov Yaxyobek</h1>
+<p> Designer</p>
+
+<button>View Work</button>
+
+</section>
+
+<section class="section" id="work">
+
+<h2>Selected Work</h2>
+
+<div class="projects">
+
+
+<div class="project">
+<img src="download (3).jpg">
+<div class="project-title">FASTLEARN</div>
+</div>
+
+<div class="project">
+<img src="download (2).jpg">
+<div class="project-title">TOPICUZ</div>
+</div>
+
+<div class="project">
+<img src="download.jpg">
+<div class="project-title">Data Analistic</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="about">
+
+<h2>About Me</h2>
+
+<p class="about">
+I am Masharipov Yaxyobek Danyorivich  I was born on 15.08.2010. I am learning English and IT
+</p>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>Contact</h2>
+
+<p style="text-align:center;margin-top:20px;color:#aaa;">
+yaxyobekmasharipov915@gmail.com
+<br>
+ Telegram @yaxyob1k_915 / Instagram @yaxyob1k_915
+</p>
+
+</section>
+
+</body>
+</html>
